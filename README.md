@@ -19,7 +19,7 @@ The data is a small subset of sales transactions from a food manufacturer over a
 - **Depot:** depot ID, town and state
 - **Product:** product ID, product name and product category
 
-> Note: the dataset is not included in this repository. It is a subset of data provided by Grupo Bimbo, supplied as course material for an analytics assignment at the University of Waikato.
+>  Note: the source data is not included in this repository. The data was originally published on Kaggle as part of the Grupo Bimbo Inventory Demand competition (https://www.kaggle.com/competitions/grupo-bimbo-inventory-demand/data). It was reduced and modified for an analytics assignment at the University of Waikato. The data can be accessed through the Power BI report.
 
 ## Report pages
 
