@@ -34,7 +34,7 @@ The report has eight pages:
 7. **AI Input:** a decomposition tree that breaks net sales down by product category, sales channel and purchaser, and a Q&A visual.
 8. **Sales per Location:** a map of net sales by depot.
    
-To explore the report, download `Sales_Returns_Report.pbix` and open it in Power BI Desktop. The data is embedded in the file, so no separate data files are needed.
+To explore the report, download [Sales_Returns_Report.pbix](Sales_Returns_Report.pbix) and open it in Power BI Desktop. The data is embedded in the file, so no separate data files are needed.
 
 ## Measures and calculations
 
