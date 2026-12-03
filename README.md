@@ -31,7 +31,7 @@ The report has eight pages:
 4. **Revenue:** share of net sales by sales channel (donut chart), and net sales by purchaser (bar chart).
 5. **Actual Demand:** actual demand by product category over the seven weeks, with a week filter, and a weekly count of actual demand with a forecast band.
 6. **Returns by Purchaser:** quantity returned by purchaser, a return percentage chart by product category, and a table of quantity delivered, quantity returned and average return rate by product category.
-7. **AI Input:** a decomposition tree that breaks net sales down by product category, sales channel and purchaser, and a Q&A visual.
+7. **AI Input:** a decomposition tree that breaks net sales down by product category, sales channel and purchaser.
 8. **Sales per Location:** a map of net sales by depot.
    
 To explore the report, download [Sales_Returns_Report.pbix](Sales_Returns_Report.pbix) and open it in Power BI Desktop. The data is embedded in the file, so no separate data files are needed.
