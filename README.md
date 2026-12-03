@@ -33,6 +33,8 @@ The report has eight pages:
 6. **Returns by Purchaser:** quantity returned by purchaser, a return percentage chart by product category, and a table of quantity delivered, quantity returned and average return rate by product category.
 7. **AI Input:** a decomposition tree that breaks net sales down by product category, sales channel and purchaser, and a Q&A visual.
 8. **Sales per Location:** a map of net sales by depot.
+   
+To explore the report, download `Sales_Returns_Report.pbix` and open it in Power BI Desktop. The data is embedded in the file, so no separate data files are needed.
 
 ## Measures and calculations
 
